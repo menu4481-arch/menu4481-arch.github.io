@@ -1,2 +1,3 @@
-# menu4481-arch.github.io
-Página de gtabot (privacidad)
+# gtabot
+
+Página de la herramienta personal gtabot de missionboy55: [privacidad](privacidad.html) · [condiciones](condiciones.html)
